@@ -1,0 +1,27 @@
+a {
+  text-decoration: none;
+  color: #333;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+a:hover {
+  color: #ff9800;
+}
+
+a:active {
+  color: #e65100;
+}
+
+a:visited {
+  color: #333;
+}
+
+.navbar-page a {
+  color: white;
+  font-weight: 500;
+}
+
+.navbar-page a:hover {
+  color: #ff9800;
+}

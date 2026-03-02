@@ -1,0 +1,47 @@
+footer {
+  background: linear-gradient(90deg, #ff7e5f, #feb47b);
+  color: #fff;
+  text-align: center;
+  padding: 40px 20px;
+  font-family: 'Poppins', sans-serif;
+  border-radius: 15px 15px 0 0;
+  box-shadow: 0 -4px 10px rgba(0,0,0,0.1);
+}
+
+footer h2 {
+  font-size: 28px;
+  margin-bottom: 10px;
+}
+
+footer p {
+  font-size: 16px;
+  margin: 5px 0;
+}
+
+.footer_links {
+  margin: 15px 0;
+}
+
+.footer_links a {
+  color: #fff;
+  text-decoration: none;
+  margin: 0 12px;
+  font-weight: 600;
+  transition: 0.3s;
+}
+
+.footer_links a:hover {
+  color: #ffebcd;
+  transform: scale(1.1);
+}
+
+.footer_info p {
+  margin: 5px 0;
+  font-size: 15px;
+}
+
+footer .copyright {
+  margin-top: 20px;
+  font-size: 14px;
+  color: #fffbe0;
+}

@@ -1,0 +1,36 @@
+body {
+  margin: 0;
+  padding: 0;
+  font-family: Arial, Helvetica, sans-serif;
+  background-color: #f5f1ec;
+  color: #333;
+}
+
+/* common container */
+.home-page {
+  max-width: 900px;
+  margin: auto;
+  padding: 20px;
+  background-color: white;
+  border-radius: 8px;
+}
+
+/* headings */
+h1, h2, h3 {
+  color: #6f4e37;
+}
+
+/* paragraphs */
+p {
+  line-height: 1.6;
+  font-size: 16px;
+}
+
+/* lists */
+ul {
+  margin-left: 20px;
+}
+
+li {
+  margin-bottom: 8px;
+}

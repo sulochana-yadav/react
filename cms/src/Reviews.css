@@ -1,0 +1,12 @@
+.reviews {
+  background-color: #f7f3ef;
+}
+
+.review-card {
+  background: white;
+  margin: 15px auto;
+  padding: 20px;
+  max-width: 400px;
+  border-radius: 15px;
+  box-shadow: 0 6px 15px rgba(0, 0, 0, 0.1);
+}

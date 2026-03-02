@@ -1,0 +1,55 @@
+#loginform {
+  max-width: 400px;
+  margin: 50px auto;
+  padding: 40px;
+  background-color: aquamarine;
+  /* background: linear-gradient(to right, #ff9966, #ff5e62); */
+  border-radius: 20px;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+  color: #fff;
+  font-family: 'Poppins', sans-serif;
+}
+
+#loginform label {
+  display: block;
+  margin-top: 15px;
+  font-weight: 600;
+}
+
+#loginform input {
+  width: 100%;
+  padding: 10px;
+  margin-top: 5px;
+  border-radius: 8px;
+  border: none;
+}
+
+.buttons {
+  text-align: center;
+  margin-top: 25px;
+}
+
+.buttons button {
+  padding: 12px 20px;
+  margin: 5px;
+  border-radius: 10px;
+  border: none;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.buttons button:hover {
+  transform: scale(1.05);
+  opacity: 0.9;
+}
+
+.buttons a button {
+  background-color:aqua;
+  color: #fff;
+}
+
+.buttons button[type="button"] {
+  background-color:aqua;
+  color: #fff;
+}

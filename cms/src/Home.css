@@ -1,0 +1,24 @@
+/* Home.css */
+
+.home-page {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-start;
+  padding: 40px 20px;
+  background-color: #f5f1eb; /* matches side background */
+  font-family: 'Arial', sans-serif;
+  min-height: 90vh;
+  color: #4b3621; /* coffee-brown text */
+}
+
+.home-page img {
+  width: 400px;
+  height: 300px;
+  padding: 10px;
+  background-color: #ffffff; /* keep image background white */
+  border-radius: 20px;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+  object-fit: cover;
+  margin: 25px 0;
+}

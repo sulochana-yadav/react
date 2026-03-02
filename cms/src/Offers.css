@@ -1,0 +1,13 @@
+.offers {
+  background-color: #ffffff;
+}
+
+.offer-card {
+  background: #fff3e6;
+  margin: 15px auto;
+  padding: 20px;
+  max-width: 400px;
+  border-radius: 15px;
+  font-weight: 500;
+  box-shadow: 0 6px 15px rgba(0, 0, 0, 0.1);
+}

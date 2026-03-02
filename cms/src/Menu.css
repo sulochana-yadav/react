@@ -1,0 +1,67 @@
+/* Menu.css */
+
+.menu-page {
+  padding: 20px;
+  text-align: center;
+  background-color: #fdf5e6; /* light coffee color */
+}
+
+.menu-page h1 {
+  margin-bottom: 30px;
+  color: #6f4e37;
+  font-family: 'Arial', sans-serif;
+}
+
+.menu-items {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 20px;
+}
+
+.menu-item {
+  background-color: #fff;
+  padding: 15px;
+  width: 220px;
+  border-radius: 15px;
+  box-shadow: 0px 4px 8px rgba(0,0,0,0.1);
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.menu-item:hover {
+  transform: translateY(-5px);
+  box-shadow: 0px 6px 12px rgba(0,0,0,0.2);
+}
+
+/* Remove circular style, images stay normal */
+.menu-item img.menu-img {
+  width: 150px;
+  height: 150px;
+  object-fit: cover;
+  margin-bottom: 10px;
+}
+
+.menu-item h3 {
+  margin: 5px 0;
+  color: #6f4e37;
+}
+
+.menu-item p {
+  font-size: 14px;
+  color: #333;
+}
+
+.menu-item button {
+  margin-top: 10px;
+  padding: 8px 15px;
+  background-color: #6f4e37;
+  color: #fff;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+.menu-item button:hover {
+  background-color: #563d2d;
+}
